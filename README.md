@@ -1,4 +1,10 @@
 FpsPingDisplay
+
+<p align="left">
+  <a href="https://github.com/TristanPbty/FpsPingDisplay"><img src="https://img.shields.io/badge/GITHUB-REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://fabricmc.net/"><img src="https://img.shields.io/badge/FABRIC-DBD0B4?style=for-the-badge&labelColor=1a1a1a" alt="Fabric"></a>
+</p>
+
 Displays FPS and Ping at the top left of the screen.
 Features
 FPS counter at the top left of the screen
